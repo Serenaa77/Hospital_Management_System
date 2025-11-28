@@ -1,0 +1,3 @@
+cd "C:\Users\HP\OneDrive\Desktop\HospitalManagement\src"
+javac *.java 
+java Main  
